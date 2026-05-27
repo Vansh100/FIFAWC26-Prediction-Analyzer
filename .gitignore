@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Virtual Environments
+venv/
+**/venv/
+ENV/
+env/
+
+# Environment Variables
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Python Cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build Folders (Vite/React/etc.)
+dist/
+**/dist/
+dist-ssr/
+**/dist-ssr/
+build/
+**/build/
+
+# IDE and Logs
+.vscode/
+.idea/
+*.log
+.system_generated/
